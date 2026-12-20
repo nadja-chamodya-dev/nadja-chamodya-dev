@@ -1,51 +1,37 @@
+# Nadija Chamodya
 
-<!-- ======================================================= -->
-<!--          NADija CHAMODYA | GITHUB PROFILE                -->
-<!-- ======================================================= -->
+\<div align="center">
 
-<div align="center">
+\<h3>Software Engineer | Application Development | Software Engineering\</h3>
 
-  <h1>Nadija Chamodya</h1>
+\<p>
+Building practical software solutions, exploring modern technologies,
+and continuously improving through problem-solving and development.
+\</p>
 
-  <h3>Software Developer | Java SE | Web Development</h3>
+\<p> \<a href="[https://github.com/nadja-chamodya-dev](https://github.com/nadja-chamodya-dev)"> \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/nadija-chamodya-3a1b46452/](https://www.linkedin.com/in/nadija-chamodya-3a1b46452/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:nadija.chamodya.dev\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \</p>
 
-  <p>
-    Building practical applications, exploring software engineering,
-    and continuously improving through code.
-  </p>
+📍 Sri Lanka
 
-  <p>
-    <a href="https://github.com/nadja-chamodya-dev">
-      <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
-    </a>
-    <a href="https://www.linkedin.com/in/nadija-chamodya-3a1b46452/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
-    </a>
-  </p>
-
-  <p>
-    <strong>📍 Sri Lanka</strong>
-  </p>
-
-</div>
+\</div>
 
 ---
 
 ## 👋 About Me
 
-Hello! I'm **Nadija Chamodya**, a software developer interested in Java development, backend engineering, and modern web applications.
+Hello! I'm **Nadija Chamodya**, a software engineering enthusiast interested in designing, developing, and improving practical software applications.
 
-I enjoy understanding how software systems work, developing practical solutions, and improving the quality of my code through continuous learning and hands-on development.
+I enjoy exploring programming concepts, understanding how software systems work, solving technical problems, and developing applications with an emphasis on code quality, functionality, and maintainability.
 
-- ☕ **Java SE:** Advanced
-- 🐘 **PHP:** Intermediate
-- 🌐 **Web Development:** HTML5, CSS3, JavaScript
-- 🗄️ **Database:** MySQL
-- 🧩 **Programming Concepts:** Object-Oriented Programming (OOP)
-- 🔧 **Version Control:** Git and GitHub
-- 🎯 **Main Interest:** Full-Stack Web Development and Software Engineering
+My interests span across software development, backend engineering, database management, application design, and modern development technologies.
 
-I'm particularly interested in writing maintainable code, understanding application architecture, and developing useful software with a strong focus on functionality and usability.
+- 💻 Interested in software engineering and application development.
+- ☕ Focused on strengthening programming skills with Java.
+- 🧩 Interested in Object-Oriented Programming and software design.
+- 🗄️ Exploring relational and NoSQL database technologies.
+- 🌐 Interested in backend systems and modern web technologies.
+- 🎨 Exploring UI/UX design and interface development.
+- 🚀 Continuously learning through practical projects and experimentation.
 
 ---
 
@@ -53,82 +39,106 @@ I'm particularly interested in writing maintainable code, understanding applicat
 
 ### 01. Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Java_SE-Advanced-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Advanced"/>
-  <img src="https://img.shields.io/badge/PHP-Intermediate-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP Intermediate"/>
-  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
+\</p>
+
+- Java SE
+- Object-Oriented Programming (OOP)
+- JavaScript fundamentals
+- Programming logic and problem-solving
 
 ### 02. Frontend Development
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
+\<p>
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" />
+\</p>
 
-- Semantic HTML and web page structure
-- Responsive interface development
-- CSS styling and layouts
-- JavaScript-based interactions
+- Responsive web interfaces
+- Modern CSS layouts and styling
+- Bootstrap-based interface development
+- Utility-first styling with Tailwind CSS
 
 ### 03. Backend Development
 
-<p>
-  <img src="https://img.shields.io/badge/Java_SE-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java SE"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-</p>
+\<p> \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" /> \</p>
 
-- Java SE programming
-- Object-Oriented Programming
-- PHP server-side development
-- Web application development concepts
+- Java-based application development
+- Node.js runtime
+- Backend programming concepts
+- Application logic and problem-solving
 
 ### 04. Database Management
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-</p>
+\<p> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" /> \</p>
 
-- Relational database concepts
+- Relational Database Management
 - SQL fundamentals
-- Database integration
+- NoSQL database concepts
+- Document-oriented data storage
+- Database design and integration
 
-### 05. Development Tools
+### 05. Development Tools & IDEs
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
-</p>
+\<p> \<img src="[https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge\&logo=intellijidea\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
+
+- IntelliJ IDEA
+- Visual Studio Code
+- Git and GitHub
+- Development workflow and version control
+
+### 06. Design & Prototyping
+
+\<p>
+\<img src="[https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)" />
+\</p>
+
+- UI/UX design concepts
+- Interface design
+- Wireframing and prototyping
+
+### 07. Embedded Systems & Electronics
+
+\<p>
+\<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" />
+\</p>
+
+- Arduino platform
+- Basic electronics and embedded development
+- Hardware and software interaction
 
 ---
 
-## 🎯 Development Interests
+## 🎯 Areas of Interest
 
-Areas of software development that I'm interested in exploring and improving:
-
-| Area | Focus |
-|---|---|
-| Software Engineering | Clean and maintainable code |
-| Backend Development | Server-side application logic |
-| Web Development | Responsive and user-friendly interfaces |
-| Database Engineering | Relational data and SQL |
-| Application Design | Software structure and architecture |
-| Problem Solving | Logical thinking and programming solutions |
+| Area                    | Interest                                       |
+| ----------------------- | ---------------------------------------------- |
+| Software Engineering    | Software quality and engineering principles    |
+| Application Development | Building practical applications                |
+| Backend Development     | Server-side logic and application architecture |
+| Database Engineering    | Relational and NoSQL databases                 |
+| Web Technologies        | Modern web application development             |
+| UI/UX Design            | User-friendly interfaces and usability         |
+| Problem Solving         | Logical thinking and efficient solutions       |
+| Embedded Systems        | Hardware and software integration              |
 
 ---
 
 ## 📚 Current Development Focus
 
-I'm continuously improving my development skills with a focus on:
+I'm continuously improving my technical knowledge through learning, experimentation, and practical development.
 
-- Building complete web applications.
-- Strengthening backend programming skills.
+- Strengthening programming and problem-solving skills.
+- Developing structured and maintainable applications.
+- Exploring backend development technologies.
 - Improving database design and integration.
 - Understanding software architecture and design principles.
-- Writing readable, reusable, and maintainable code.
-- Exploring practical approaches to solving development problems.
+- Exploring modern development tools and workflows.
+- Learning to build reliable and user-friendly applications.
 
 ---
 
@@ -139,14 +149,14 @@ I'm continuously improving my development skills with a focus on:
 A fashion e-commerce project showcase covering a customer-facing shopping experience and an administration dashboard.
 
 **Documented project areas:**
+
 - Customer storefront and product discovery.
 - Product browsing and shopping journey.
 - Wishlist and shopping cart concepts.
 - Administration dashboard and store-management modules.
 - Project structure and interface documentation.
 
-**Repository:**  
-[View VÉLORA Project](https://github.com/nadja-chamodya-dev/premium-fashion-ecommerce-showcase)
+**Repository:** [View VÉLORA Project](https://github.com/nadja-chamodya-dev/premium-fashion-ecommerce-showcase)
 
 > Note: This is a documentation and screenshot showcase repository, not the application's source code or database repository.
 
@@ -155,35 +165,36 @@ A fashion e-commerce project showcase covering a customer-facing shopping experi
 A frontend portfolio project containing website pages, styling resources, and JavaScript files.
 
 **Technologies and resources:**
+
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap stylesheet
+- Bootstrap
 
-**Repository:**  
-[View Portfolio Project](https://github.com/nadja-chamodya-dev/portfolio)
+**Repository:** [View Portfolio Project](https://github.com/nadja-chamodya-dev/portfolio)
 
 ---
 
 ## 💡 My Development Principles
 
-- **Continuous Learning** — Improve technical knowledge through consistent practice.
-- **Readable Code** — Prefer clarity, structure, and maintainability.
-- **Practical Development** — Focus on understanding and solving real problems.
-- **Attention to Detail** — Consider usability, functionality, and code quality.
-- **Growth Mindset** — Learn from challenges and keep improving.
+- **Clean Code** — Write readable, organized, and maintainable code.
+- **Problem Solving** — Approach challenges with logical thinking.
+- **Continuous Learning** — Keep improving technical knowledge.
+- **Practical Development** — Focus on building useful applications.
+- **Attention to Detail** — Consider functionality, usability, and quality.
+- **Growth Mindset** — Learn from challenges and improve consistently.
 
 ---
 
 ## 📈 GitHub Activity
 
-Explore my repositories, development work, and contributions on GitHub.
+Explore my repositories, development work, and contributions.
 
-<p align="center">
-  <a href="https://github.com/nadja-chamodya-dev?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
-  </a>
-</p>
+\<div align="center">
+
+\<a href="[https://github.com/nadja-chamodya-dev?tab=repositories](https://github.com/nadja-chamodya-dev?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
 
 My GitHub contribution graph is available directly on my profile.
 
@@ -191,22 +202,20 @@ My GitHub contribution graph is available directly on my profile.
 
 ## 🤝 Connect With Me
 
-I'm interested in connecting with developers, learning from the developer community, and exploring opportunities to collaborate on software projects.
+I'm interested in connecting with developers, sharing knowledge, learning from the developer community, and exploring opportunities to collaborate on software projects.
 
-<div align="center">
+\<div align="center">
 
-  <a href="https://github.com/nadja-chamodya-dev">
-    <img src="https://img.shields.io/badge/GitHub-nadja--chamodya--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+\<a href="[https://github.com/nadja-chamodya-dev](https://github.com/nadja-chamodya-dev)"> \<img src="[https://img.shields.io/badge/GitHub-nadja--chamodya--dev-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-nadja--chamodya--dev-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-  <a href="https://www.linkedin.com/in/nadija-chamodya-3a1b46452/">
-    <img src="https://img.shields.io/badge/LinkedIn-Nadija%20Chamodya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+\<a href="[https://www.linkedin.com/in/nadija-chamodya-3a1b46452/](https://www.linkedin.com/in/nadija-chamodya-3a1b46452/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Nadija%20Chamodya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Nadija%20Chamodya-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-  <br/><br/>
+\<a href="mailto\:nadija.chamodya.dev\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-  <strong>Thank you for visiting my profile!</strong>
+\<br/>\<br/>
 
-  <p>Learn continuously. Build thoughtfully. Improve consistently.</p>
+**Thank you for visiting my profile!**
 
-</div>
+*Learn continuously. Build thoughtfully. Engineer with purpose.*
+
+\</div>
